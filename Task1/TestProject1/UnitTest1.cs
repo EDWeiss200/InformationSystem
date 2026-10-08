@@ -14,8 +14,11 @@ namespace Task1
             E--|>A
             D--|>C
             F--|>C
-            A==>F
+            Ao->F
             """;
+
+
+
 
 
             Dictionary<string, List<List<string>>> etalon = new Dictionary<string, List<List<string>>>();
@@ -43,8 +46,8 @@ namespace Task1
             E--|>C
             D--|>B
             F--|>B
-            F==>E
-            D==>C
+            Fo->E
+            Do->C
             """;
 
 
@@ -74,8 +77,8 @@ namespace Task1
             E--|>C
             F--|>E
             F==|>B
-            F==>E
-            D==>C
+            Fo->E
+            Do->C
             """;
 
             Dictionary<string, List<List<string>>> result = Program.GenerateAdjacancyList(data);
