@@ -16,8 +16,8 @@ namespace Task1
             {
                 using (StreamReader reader = new StreamReader(path))
                 {
-                    string line;
-                    while ((line = reader.ReadLine()) != null)
+                    string? line;
+                    while ((line = reader.ReadLine()) is not null)
                     {
                         lines.Add(line);
                     }
