@@ -3,3 +3,9 @@ obj/
 *.user
 *.suo
 .vs/
+.tools/
+_site/
+*.nettrace
+*.etlx
+*.nupkg
+publish/
